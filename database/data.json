@@ -1,0 +1,16 @@
+{
+    "produits": [
+        {
+            "id":1,
+            "type":"Ordinateur portable gaming",
+            "prix":"1199 €",
+            "localisation":"Chine"
+        },
+        {
+            "id":2,
+            "type":"Ordinateur portable de travail",
+            "prix":"799 €",
+            "localisation":"France"
+        }
+    ]
+}
