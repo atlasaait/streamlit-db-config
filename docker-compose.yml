@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  api:
+    # On indique à Docker où trouver le Dockerfile
+    build: 
+      context: ./api
+    container_name: mon_api_container
+    ports:
+      # Port hôte : Port conteneur (adapte 8000 si c'est FastAPI)
+      - "8000:8000"
+    volumes:
+      # C'est la ligne clé pour ton besoin :
+      # On monte le dossier local './database' vers le dossier '/app/database' dans le conteneur.
+      # Ainsi, si l'API écrit dans data.json, ça se répercute chez toi.
+      - ./database:/app/database
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
