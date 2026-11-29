@@ -10,7 +10,7 @@ st.text("imma add an api and a database")
 
 if st.button("Récupérer les données"):
     try:
-        # On appelle le service 'api' via son nom de service Docker
+        # On appelle le service 'api'
         response = requests.get(f"{API_URL}/data")
         st.write(response.json())
     except Exception as e:
