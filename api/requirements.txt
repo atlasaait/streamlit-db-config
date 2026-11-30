@@ -1,0 +1,3 @@
+fastapi>=0.0.34
+fastapi cloud>=0.28.1
+uvicorn>=0.55.0
